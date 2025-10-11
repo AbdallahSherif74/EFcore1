@@ -13,7 +13,11 @@ namespace EFcore1.Contexts
         public iti() { }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=.; Database=iti ; Trusted_Connection=True ; TrustServerCertificate=true");
+            optionsBuilder.UseSqlServer("Server=DESKTOP-BSKCT3\\MSSQLSERVER01; Database=iti; Trusted_Connection=True; TrustServerCertificate=true");
+        }
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            
         }
 
         public DbSet<Student> students { get; set; }

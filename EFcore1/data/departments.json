@@ -1,0 +1,17 @@
+[
+  {
+    "DepartmentId": 10,
+    "DeptName": "Software Engineering",
+    "Location": "Building A"
+  },
+  {
+    "DepartmentId": 20,
+    "DeptName": "Database Administration",
+    "Location": "Building B"
+  },
+  {
+    "DepartmentId": 30,
+    "DeptName": "Cloud Computing",
+    "Location": "Building C"
+  }
+]

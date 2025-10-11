@@ -1,0 +1,26 @@
+[
+  {
+    "StudentId": 101,
+    "Name": "Alice Smith",
+    "Age": 22,
+    "DeptId": 10
+  },
+  {
+    "StudentId": 102,
+    "Name": "Bob Johnson",
+    "Age": 24,
+    "DeptId": 10
+  },
+  {
+    "StudentId": 201,
+    "Name": "Charlie Brown",
+    "Age": 21,
+    "DeptId": 20
+  },
+  {
+    "StudentId": 301,
+    "Name": "Diana Prince",
+    "Age": 23,
+    "DeptId": 30
+  }
+]
